@@ -34,4 +34,4 @@ class Solution:
                 if i+2<n and nums[i+2]-nums[i+1]==d:
                     r=right[i+1]
                 ans=max(ans,l+1+r)
-        return min(ans,r)
+        return min(ans,5)
